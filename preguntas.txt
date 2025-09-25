@@ -1,0 +1,17 @@
+
+        
+        ¿Qué instrucción se usa en Java para leer datos por teclado?
+         B)
+        
+         ¿Qué operador se usa para comparar igualdad entre dos valores primitivos en Java?
+         B) 
+        
+         ¿Cuál de las siguientes opciones es un ciclo en Java?
+         C) 
+        
+        ¿Qué palabra clave se usa para definir una clase en Java?
+        B) 
+        
+        ¿Qué imprime este código?
+        B) 
+        
